@@ -13,5 +13,5 @@ PAS es una aplicación web que permite el ingreso de inventario sobrante a las e
 ## Menu
 
 * [[Entregable](https://github.com/tmarina1/ReponP2/wiki/Entregable)]
-* [[Guía de estilos de programación](https://github.com/tmarina1/TISproject/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)]
+* [[Guía de estilos de programación](https://github.com/tmarina1/ReponP2/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)]
 * [[Reglas de programación](https://github.com/tmarina1/TISproject/wiki/Reglas-de-programaci%C3%B3n)]
